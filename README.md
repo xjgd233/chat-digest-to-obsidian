@@ -51,4 +51,6 @@ python3 -m unittest -v
 
 ## 文档参考
 
+[工程文档：架构、数据格式、故障恢复与验证](docs/architecture.md)
+
 [PixelMate 的项目展示](https://github.com/xjgd233/PixelMate) · [shot-scraper 的命令与示例组织方式](https://github.com/simonw/shot-scraper)

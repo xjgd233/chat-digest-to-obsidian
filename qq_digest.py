@@ -399,6 +399,7 @@ def main():
     parser.add_argument('--config',type=Path,required=True)
     parser.add_argument('--state-dir',type=Path,required=True)
     parser.add_argument('--test-group-only',action='store_true',required=True)
+    parser.add_argument('--test-group-id',required=True,help='当前运行允许的唯一测试群编号')
     parser.add_argument('--listen-key',type=Path,help='仅运行本机单向事件接收')
     parser.add_argument('--start',required=True,type=timestamp)
     parser.add_argument('--end',required=True,type=timestamp)
@@ -407,8 +408,8 @@ def main():
     if not groups:
         print('白名单为空，未采集')
         return
-    if set(groups)!={'1131497781'}:
-        parser.error('第 2 阶段只允许使用已验收的测试群')
+    if set(groups) != {args.test_group_id}:
+        parser.error('只允许使用显式指定的测试群')
     if args.end <= args.start:
         parser.error('结束时间必须晚于起点')
     if not args.listen_key and args.end > int(time.time()):
