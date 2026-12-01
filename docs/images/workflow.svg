@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 302" width="1056" height="302" role="img">
+<title>聊天日报 → Obsidian</title>
+<rect x="1" y="1" width="1054" height="300" rx="22" fill="#101b2b" stroke="#304258"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="42" y="60" font-size="30" font-weight="700" fill="#f4f8ff">聊天日报 → Obsidian</text>
+<text x="42" y="92" font-size="17" font-weight="400" fill="#becce0">按群和时间窗口收集消息，生成 Markdown。</text>
+<rect x="42" y="122" width="220" height="136" rx="14" fill="#1a2a40" stroke="#334964"/>
+<rect x="58" y="140" width="28" height="5" rx="2" fill="#6ee7b7"/>
+<text x="58" y="180" font-size="21" font-weight="700" fill="#f8fbff">读取消息</text>
+<text x="58" y="212" font-size="16" font-weight="400" fill="#d0deee">逐页拉取群历史</text>
+<text x="58" y="235" font-size="16" font-weight="400" fill="#d0deee">按群和时间过滤</text>
+<path d="M267 190 h18 m-6 -5 l6 5 -6 5" fill="none" stroke="#6ee7b7" stroke-width="2"/>
+<rect x="292" y="122" width="220" height="136" rx="14" fill="#1a2a40" stroke="#334964"/>
+<rect x="308" y="140" width="28" height="5" rx="2" fill="#6ee7b7"/>
+<text x="308" y="180" font-size="21" font-weight="700" fill="#f8fbff">本地去重</text>
+<text x="308" y="212" font-size="16" font-weight="400" fill="#d0deee">标准化事件</text>
+<text x="308" y="235" font-size="16" font-weight="400" fill="#d0deee">写入 SQLite</text>
+<path d="M517 190 h18 m-6 -5 l6 5 -6 5" fill="none" stroke="#6ee7b7" stroke-width="2"/>
+<rect x="542" y="122" width="220" height="136" rx="14" fill="#1a2a40" stroke="#334964"/>
+<rect x="558" y="140" width="28" height="5" rx="2" fill="#6ee7b7"/>
+<text x="558" y="180" font-size="21" font-weight="700" fill="#f8fbff">生成日报</text>
+<text x="558" y="212" font-size="16" font-weight="400" fill="#d0deee">按群与类别整理</text>
+<text x="558" y="235" font-size="16" font-weight="400" fill="#d0deee">原子写入并读回</text>
+<path d="M767 190 h18 m-6 -5 l6 5 -6 5" fill="none" stroke="#6ee7b7" stroke-width="2"/>
+<rect x="792" y="122" width="220" height="136" rx="14" fill="#1a2a40" stroke="#334964"/>
+<rect x="808" y="140" width="28" height="5" rx="2" fill="#6ee7b7"/>
+<text x="808" y="180" font-size="21" font-weight="700" fill="#f8fbff">更新进度</text>
+<text x="808" y="212" font-size="16" font-weight="400" fill="#d0deee">完整窗口才推进</text>
+<text x="808" y="235" font-size="16" font-weight="400" fill="#d0deee">有缺口时可以补跑</text>
+</g>
+</svg>
