@@ -2,7 +2,7 @@
 
 把指定群和时间窗口内的消息整理成 Markdown 日报。公开版可以用虚构消息离线跑一轮，观察增量读取、去重、写入和补跑如何配合。
 
-![从消息历史到 Markdown 与处理进度的流程图](docs/images/workflow.svg)
+演示里有三条消息：「窗口开始前的消息」「示例提醒：请核对项目文档」「示例公告：明天提交读书笔记」。第一条落在查询时间之前。运行 `python3 demo.py` 后，日报留下后两条，并按消息发出时间算出“明天”的日期。
 
 ## 先看实际输出
 
@@ -34,6 +34,8 @@ python3 -m unittest -v
 
 ## 为什么这么处理
 
+![分页、去重、生成日报和保存进度](docs/images/workflow.svg)
+
 | 层 | 做什么 | 遇到异常时 |
 | --- | --- | --- |
 | 消息来源 | 从指定群分页读取，按时间窗口过滤 | 页面停滞、缺口或错误可体现在覆盖结果中。 |
@@ -52,5 +54,3 @@ python3 -m unittest -v
 ## 文档参考
 
 [工程文档：架构、数据格式、故障恢复与验证](docs/architecture.md)
-
-[PixelMate 的项目展示](https://github.com/xjgd233/PixelMate) · [shot-scraper 的命令与示例组织方式](https://github.com/simonw/shot-scraper)
